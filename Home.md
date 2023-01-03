@@ -1,3 +1,3 @@
-# Welcome to the weather-app wiki!
+## Welcome to the weather-app wiki!
 
 Yello, Werld!
